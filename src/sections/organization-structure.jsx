@@ -12,6 +12,7 @@ export default function StrukturOrganisasi() {
       role: 'Ketua Himpunan',
       dept: 'BPH',
       image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400',
+      animation : 'slide-in-left'
     },
     {
       id: 2,
@@ -19,6 +20,7 @@ export default function StrukturOrganisasi() {
       role: 'Wakil Ketua',
       dept: 'BPH',
       image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=400',
+      animation: 'slide-in-down'
     },
     {
       id: 3,
@@ -26,6 +28,7 @@ export default function StrukturOrganisasi() {
       role: 'Kepala Departemen',
       dept: 'IPTEK',
       image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400',
+      animation : 'slide-in-down'
     },
     {
       id: 4,
@@ -33,6 +36,7 @@ export default function StrukturOrganisasi() {
       role: 'Kepala Departemen',
       dept: 'Humas',
       image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400',
+      animation : 'slide-in-right'
     },
   ]
 
@@ -45,7 +49,7 @@ export default function StrukturOrganisasi() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
    
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 fade-in-section">
           <div>
             <h2 className="text-3xl font-bold tracking-tight   mb-2">
               Struktur Organisasi
@@ -78,7 +82,7 @@ export default function StrukturOrganisasi() {
           {filteredMembers.map((member) => (
             <div
               key={member.id}
-              className=" rounded-2xl p-3 border border-slate-200/80 dark:border-slate-700/80 shadow-xs hover:shadow-md transition duration-200"
+              className={` rounded-2xl p-3 border border-slate-200/80 dark:border-slate-700/80 shadow-xs hover:shadow-md transition duration-200 ${member.animation}`}
             >
              
               <div className="relative mb-4">

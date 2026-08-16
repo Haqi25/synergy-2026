@@ -18,7 +18,7 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           
        
-          <div className="rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-700/80 shadow-xs">
+          <div className="rounded-2xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-700/80 shadow-xs slide-in-left">
             <h3 className="text-2xl font-bold  mb-6">
               Aspirasi Anonim
             </h3>
@@ -67,7 +67,7 @@ export default function Contact() {
           </div>
 
           
-          <div className="space-y-6 ">
+          <div className="space-y-6 slide-in-right ">
             <h3 className="text-[24px] font-bold  font-[Plus Jakarta Sans]  font-semibold">
               Hubungi Kami
             </h3>

@@ -1,7 +1,7 @@
 export default function Footer(){
     return(
         <>
-       <footer className="w-full bg-slate-900 text-slate-300 border-t border-slate-800 py-8 sm:py-10 transition-colors duration-200">
+       <footer className="w-full bg-slate-900 text-slate-300 border-t border-slate-800 py-8 sm:py-10 transition-colors duration-200 fade-in-section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           

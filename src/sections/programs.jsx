@@ -14,6 +14,7 @@ export default function Programs(){
       statusColor: 'bg-emerald-500/80 text-white',
       desc: 'Annual gathering of student developers and industry professionals sharing insights on...',
       image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=500',
+      animation : 'slide-in-left'
     },
     {
       id: 2,
@@ -23,6 +24,7 @@ export default function Programs(){
       statusColor: 'bg-amber-500/80 text-white',
       desc: 'Implementing basic IoT solutions for local farming communities to improve yield and...',
       image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=500',
+      animation : 'slide-in-down'
     },
     {
       id: 3,
@@ -32,6 +34,7 @@ export default function Programs(){
       statusColor: 'bg-emerald-500/80 text-white',
       desc: 'Fostering camaraderie through inter-departmental sports competitions and e-...',
       image: 'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=500',
+      animation : 'slide-in-right'
     },
   ]
 
@@ -42,7 +45,7 @@ export default function Programs(){
 
     return (
         <>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 fade-in-section">
                 <h2 className="font-[Plus Jakarta Sans] font-bold text-[48px] text-center">Discover Our Initiatives</h2>
                 <p className="font-[Inter] font-normal text-[18px] text-center">Explore the diverse range of academic, non-academic, and community service<br></br>
 programs driven by HIMA Synergy 2026.</p>
@@ -52,7 +55,7 @@ programs driven by HIMA Synergy 2026.</p>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 fade-in-section">
           <h2 className=" sm:text-3xl font-semibold text-[24px] font-[Plus Jakarta Sans] ">
             Program Kerja & Kegiatan
           </h2>
@@ -79,7 +82,7 @@ programs driven by HIMA Synergy 2026.</p>
           {filteredProker.map((item) => (
             <div
               key={item.id}
-              className="  rounded-2xl p-3 border border-slate-200/80 dark:border-slate-700/80 shadow-xs hover:shadow-md transition duration-200 flex flex-col justify-between"
+              className={` rounded-2xl p-3 border border-slate-200/80 dark:border-slate-700/80 shadow-xs hover:shadow-md transition duration-200 flex flex-col justify-between ${item.animation}`}
             >
               <div>
            

@@ -8,7 +8,9 @@ import OrganizationStructure from './sections/organization-structure'
 import Programs from './sections/programs'
 import Contact from './sections/contact'
 import Footer from './sections/footer'
+import {useScrollAnimation} from './hooks/useScrollAnimation'
 function App() {
+      useScrollAnimation();
   const [darkMode, setDarkMode] = useState(true)
 
   useEffect(() => {
@@ -17,6 +19,8 @@ function App() {
     } else {
       document.documentElement.classList.remove('dark')
     }
+    
+
   }, [darkMode])
 
   return (

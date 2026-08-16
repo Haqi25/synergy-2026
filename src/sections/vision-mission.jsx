@@ -10,10 +10,10 @@ import collaboration from '../assets/collaboration.png'
 export default function VisionMission() {
 
     const values = [
-        { id: 1, icon: integrity, title: 'Integrity'},
-        { id: 2, icon : innovation, title: 'Innovation'},
-        {id: 3, icon :  collaboration, title: 'Collaboration'},
-        {id: 4, icon : inclusivity, title: 'Inclusivity'}
+        { id: 1, icon: integrity, title: 'Integrity', animation : 'slide-in-left'},
+        { id: 2, icon : innovation, title: 'Innovation', animation : 'slide-in-down'},
+        {id: 3, icon :  collaboration, title: 'Collaboration', animation : 'slide-in-down'},
+        {id: 4, icon : inclusivity, title: 'Inclusivity', animation: 'slide-in-right'}
     ]
 
     return(
@@ -23,7 +23,7 @@ export default function VisionMission() {
  
   <div className="flex flex-col gap-4 p-6 rounded-2xl shadow-xs">
  
-    <div className="flex items-center gap-3">
+    <div className="flex items-center gap-3 slide-in-left">
       <img src={eye} alt="Vision Icon" className="w-6 h-6 object-contain" />
       <h2 className="font-bold text-2xl ">
         Visi
@@ -31,13 +31,13 @@ export default function VisionMission() {
     </div>
 
    
-    <p className="italic text-lg  leading-relaxed">
+    <p className="italic text-lg  leading-relaxed slide-in-left">
       "Menjadikan HIMA sebagai episentrum inovasi mahasiswa yang adaptif, kolaboratif, dan berdampak nyata bagi lingkungan akademik dan masyarakat luas di era digital."
     </p>
   </div>
 
  
-  <div className="flex flex-col gap-4 p-6 rounded-2xl shadow-xs">
+  <div className="flex flex-col gap-4 p-6 rounded-2xl shadow-xs slide-in-right">
  
     <div className="flex items-center gap-3 mb-2">
       <img src={flag} alt="Mission Icon" className="w-6 h-6 object-contain" />
@@ -75,7 +75,7 @@ export default function VisionMission() {
 
 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
    {values.map((value) => ( 
-        <div key={value.id} className='p-6 rounded-2xl' >
+        <div key={value.id} className={`p-6 rounded-2xl ${value.animation}`  }>
                 <div className='items-center justify-center flex'>
                      <img  src={value.icon}></img>
                 </div>
