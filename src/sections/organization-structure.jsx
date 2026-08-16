@@ -1,5 +1,8 @@
 import { useState } from 'react'
-
+import Budi from '../assets/Budi_Santoso.png'
+import sitiRahma from '../assets/Siti_Rahma.png'
+import andiWijaya from '../assets/Andi_Wijaya.png'
+import nisaPutri from '../assets/Nisa_Putri.png'
 export default function StrukturOrganisasi() {
   const [activeTab, setActiveTab] = useState('Semua')
 
@@ -11,7 +14,7 @@ export default function StrukturOrganisasi() {
       name: 'Budi Santoso',
       role: 'Ketua Himpunan',
       dept: 'BPH',
-      image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400',
+      image: Budi,
       animation : 'slide-in-left'
     },
     {
@@ -19,7 +22,7 @@ export default function StrukturOrganisasi() {
       name: 'Siti Rahma',
       role: 'Wakil Ketua',
       dept: 'BPH',
-      image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=400',
+      image: sitiRahma,
       animation: 'slide-in-down'
     },
     {
@@ -27,7 +30,7 @@ export default function StrukturOrganisasi() {
       name: 'Andi Wijaya',
       role: 'Kepala Departemen',
       dept: 'IPTEK',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400',
+      image: andiWijaya,
       animation : 'slide-in-down'
     },
     {
@@ -35,7 +38,7 @@ export default function StrukturOrganisasi() {
       name: 'Nisa Putri',
       role: 'Kepala Departemen',
       dept: 'Humas',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400',
+      image: nisaPutri,
       animation : 'slide-in-right'
     },
   ]

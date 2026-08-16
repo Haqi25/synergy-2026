@@ -1,5 +1,7 @@
-import React, { useState } from 'react'
-
+import { useState } from 'react'
+import techSymposium from '../assets/Tech Symposium 2026.png'
+import desaBinaan from '../assets/Desa Binaan Smart Village.png'
+import synergySports from '../assets/Synergy Sport week.png'
 export default function Programs(){
     
      const [activeTab, setActiveTab] = useState('All')
@@ -13,7 +15,7 @@ export default function Programs(){
       status: 'Finished',
       statusColor: 'bg-emerald-500/80 text-white',
       desc: 'Annual gathering of student developers and industry professionals sharing insights on...',
-      image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=500',
+      image: techSymposium,
       animation : 'slide-in-left'
     },
     {
@@ -23,7 +25,7 @@ export default function Programs(){
       status: 'Upcoming',
       statusColor: 'bg-amber-500/80 text-white',
       desc: 'Implementing basic IoT solutions for local farming communities to improve yield and...',
-      image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=500',
+      image: desaBinaan,
       animation : 'slide-in-down'
     },
     {
@@ -33,7 +35,7 @@ export default function Programs(){
       status: 'Finished',
       statusColor: 'bg-emerald-500/80 text-white',
       desc: 'Fostering camaraderie through inter-departmental sports competitions and e-...',
-      image: 'https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=500',
+      image: synergySports,
       animation : 'slide-in-right'
     },
   ]

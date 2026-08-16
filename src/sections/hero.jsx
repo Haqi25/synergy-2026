@@ -16,7 +16,7 @@ export default function Hero() {
         <p className="text-[18px] font-[Inter] font-normal">Bergabunglah dengan Synergy 2026. Kami berkomitmen untuk
 membangun ekosistem mahasiswa yang inovatif, profesional, dan
 inklusif demi kemajuan bersama.</p>
-        {/* Tombol CTA */}
+    
       <div className="mt-8 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
         <a
           href="#programs"
