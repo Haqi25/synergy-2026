@@ -113,7 +113,7 @@ export default function StrukturOrganisasi() {
   
         <div className="text-center">
           <a
-            href="#semua-pengurus"
+            href=""
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-500 dark:text-blue-400 transition"
           >
             <span>Lihat Seluruh Pengurus</span>
