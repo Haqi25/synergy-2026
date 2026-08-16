@@ -8,6 +8,7 @@ import OrganizationStructure from './sections/organization-structure'
 import Programs from './sections/programs'
 import Contact from './sections/contact'
 import Footer from './sections/footer'
+import Whatsapp from './sections/whatsapp-button'
 import {useScrollAnimation} from './hooks/useScrollAnimation'
 function App() {
       useScrollAnimation();
@@ -70,7 +71,8 @@ function App() {
       <section id="footer">
         <Footer />
       </section>
-
+      {/* //whatsapp button */}
+      <Whatsapp/>
     </div>
   )
 }
