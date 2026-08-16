@@ -1,6 +1,9 @@
 import { useState } from 'react'
 import { LuMapPin, LuMail } from 'react-icons/lu'
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
 
+const MySwal = withReactContent(Swal)
 export default function Contact() {
     const [topic, setTopic] = useState('Fasilitas Kampus')
   const [message, setMessage] = useState('')
@@ -10,6 +13,21 @@ export default function Contact() {
    
     console.log({ topic, message })
     setMessage('')
+    MySwal.fire({
+      title: 'Aspirasi Terkirim!',
+      text: 'Terima kasih, aspirasi kamu berhasil dikirim dan akan segera diproses.',
+      icon: 'success',
+      confirmButtonText: 'Siap!',
+      confirmButtonColor: '#2563EB', 
+      customClass: {
+        popup: 'rounded-2xl dark:bg-slate-800 dark:text-white', 
+        title: 'dark:text-white',
+        htmlContainer: 'dark:text-slate-300',
+      },
+    })
+
+  
+    e.target.reset()
   }
 
   return (
